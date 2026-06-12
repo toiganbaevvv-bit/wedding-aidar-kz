@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Приглашение</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="invite.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bad+Script&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cinzel:wght@400;500&family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Первый экран -->
+
+    <section class="hero-section">
+
+        <video autoplay muted loop playsinline class="bg-video">
+            <source src="./Video.mp4" type="video/mp4">
+        </video>
+
+        <div class="overlay">
+
+            <div class="content">
+
+                <p class="invite-text">
+                    Үйлену тойға шақыру
+                </p>
+
+                <div class="line"></div>
+
+                <h1 class="couple-name">
+                    Айдар<br>
+                    <span>&</span><br>
+                    Арайлым
+                </h1>
+
+                <div class="music-player">
+    <audio id="bgMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-button" id="musicBtn" type="button">
+        <span class="music-icon">▶</span>
+    </button>
+
+    <p class="music-text">
+        Музыканы қосу
+    </p>
+</div>
+
+                <div class="bottom-date">
+                    26.08.2026
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Второй экран -->
+
+    <section class="about-section">
+
+        <div class="about-content">
+
+            <h2 class="dear-guests reveal-right">
+                Құрметті
+            </h2>
+
+            <p class="invitation-description reveal-right">
+                ағайын-туыс, бауырлар,
+                <br>
+                құда-жекжат, нағашы-жиен, бөлелер, құрбы-құрдас,
+                <br>
+                дос-жарандар, әріптестер, көршілер!
+                <br>
+                Осы керемет күнде жанымызда болуға шақырамыз!
+            </p>
+
+            <img src="birds.png" alt="Голуби" class="birds reveal-right">
+
+            <div class="wedding-date reveal-right">
+                26.08.2026
+            </div>
+            <div class="wedding-date reveal-right">
+                Сіздерді балаларымыз
+            </div>
+
+            <p class="love-text reveal-right">
+                Айдар мен Арайлымның үйлену тойына
+                <br>
+                арналған салтанатты ақ дастарханымыздың қадірлі қонағы 
+                <br>
+                болуға шақырамыз!
+            </p>
+
+            <!-- Тайминг -->
+
+            <div class="timing-section reveal-right">
+
+                <img src="left.png" alt="" class="side-decor left-decor">
+                <img src="right.png" alt="" class="side-decor right-decor">
+
+                <div class="event-date-title reveal-right">
+                Той салтанаты
+                </div>
+
+                <img src="date.png" alt="Дата" class="date-image reveal-right">
+
+
+                <div class="timing-text reveal-right">
+                    Басталу уақыты: 19:00
+                </div>
+                <img src="point.png" alt="Ресторан" class="restaurant reveal-right">
+
+                <div class="address-title reveal-right">
+                Мекен жайымыз:
+                </div>
+
+                <div class="address-text reveal-right">
+                Қызылорда қаласы <br>
+                ОРДА МЕЙРАМХАНАСЫ <br>
+                Астана даңғылы 76
+                </div>
+
+                <a href="https://2gis.kz/kyzylorda/geo/70000001063125043/65.539364,44.819037"
+                target="_blank"
+                class="map-button reveal-right">
+
+                <span>Картаны ашу</span>
+                </a>
+
+            </div>
+            <section class="form-section reveal">
+
+    <h2 class="form-title reveal-right">Анкета</h2>
+
+    <p class="form-subtitle reveal-right">
+        Форманы толтырыңыз:
+    </p>
+
+    <form class="guest-form" id="guestForm">
+
+        <input 
+            type="text" 
+            name="fullname" 
+            class="form-input" 
+            placeholder="Аты Тегі" 
+            required
+        >
+
+        <p class="question-title">Келе аласыз ба?</p>
+
+        <label class="choice">
+            <input type="radio" name="attendance" value="Да, я приду один / одна" required>
+            <span>Иә, мен жалғыз келемін</span>
+        </label>
+
+        <label class="choice">
+            <input type="radio" name="attendance" value="Да, я приду с супругой / супругом">
+            <span>Иә, мен жұбайыммен бірге барамын.</span>
+        </label>
+
+        <label class="choice">
+            <input type="radio" name="attendance" value="Нет, я не смогу прийти">
+            <span>Жоқ, мен келе алмаймын.</span>
+        </label>
+
+        <p class="question-title">Балаларыңыз бола ма?</p>
+
+        <label class="choice">
+            <input type="radio" name="children" value="Да" id="childrenYes">
+            <span>Иә</span>
+        </label>
+
+        <label class="choice">
+            <input type="radio" name="children" value="Нет" id="childrenNo" checked>
+            <span>Жоқ</span>
+        </label>
+
+        <div class="children-count" id="childrenCount">
+            <button type="button" id="minusBtn">−</button>
+            <span id="childNumber">1</span>
+            <button type="button" id="plusBtn">+</button>
+        </div>
+
+        <button type="submit" class="submit-btn">
+            Жіберу
+        </button>
+
+    </form>
+    <img src="birds2.png" alt="Голуби" class="birds-footer reveal-right">
+
+<p class="respect-text reveal-right">
+    Той иелері: 
+    <br>
+    Асқар - Сақыпжамал
+    <br>
+    Тойымыздың қадірлі қонағы болыңыздар!
+</p>
+
+    </section>
+
+        </div>
+
+    </section>
+    <script>
+
+const timingTitle = document.querySelector(".timing-title");
+
+const observer = new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if(entry.isIntersecting){
+
+            timingTitle.classList.add("show");
+
+        }
+
+    });
+
+}, {
+    threshold:0.5
+});
+
+observer.observe(timingTitle);
+
+</script>
+
+<script>
+const revealElements = document.querySelectorAll(
+    ".reveal, .reveal-left, .reveal-right, .reveal-zoom"
+);
+
+const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.classList.add("show");
+        }
+    });
+}, {
+    threshold:0.25
+});
+
+revealElements.forEach(element => {
+    revealObserver.observe(element);
+});
+</script>
+
+<script>
+const childrenYes = document.getElementById("childrenYes");
+const childrenNo = document.getElementById("childrenNo");
+const childrenCount = document.getElementById("childrenCount");
+const childNumber = document.getElementById("childNumber");
+const plusBtn = document.getElementById("plusBtn");
+const minusBtn = document.getElementById("minusBtn");
+const guestForm = document.getElementById("guestForm");
+
+let count = 1;
+
+childrenYes.addEventListener("change", () => {
+    childrenCount.style.display = "flex";
+});
+
+childrenNo.addEventListener("change", () => {
+    childrenCount.style.display = "none";
+    count = 1;
+    childNumber.textContent = count;
+});
+
+plusBtn.addEventListener("click", () => {
+    count++;
+    childNumber.textContent = count;
+});
+
+minusBtn.addEventListener("click", () => {
+    if(count > 1){
+        count--;
+        childNumber.textContent = count;
+    }
+});
+
+guestForm.addEventListener("submit", async function(e){
+    e.preventDefault();
+
+    const formData = new FormData(guestForm);
+
+    const data = {
+        fullname: formData.get("fullname"),
+        attendance: formData.get("attendance"),
+        children: formData.get("children"),
+        childCount: formData.get("children") === "Да" ? count : 0
+    };
+
+    try{
+        await fetch("https://script.google.com/macros/s/AKfycbxrbGyajGY3DZlwZcMcBr_n2iVGQ76EhRu4NM8c_-no3v33k0r3dWXgiKJqRVcmT93z/exec", {
+            method:"POST",
+            mode:"no-cors",
+            headers:{
+                "Content-Type":"application/json"
+            },
+            body:JSON.stringify(data)
+        });
+
+        alert("Спасибо! Ваша анкета отправлена 💍");
+
+        guestForm.reset();
+        childrenCount.style.display = "none";
+        count = 1;
+        childNumber.textContent = count;
+
+    }catch(error){
+        alert("Ошибка отправки. Попробуйте ещё раз.");
+    }
+});
+
+
+</script>
+
+<script>
+const music = document.getElementById("bgMusic");
+const musicBtn = document.getElementById("musicBtn");
+const musicIcon = document.querySelector(".music-icon");
+const musicText = document.querySelector(".music-text");
+
+musicBtn.addEventListener("click", () => {
+
+    if(music.paused){
+
+        music.play();
+
+        musicIcon.textContent = "❚❚";
+        musicText.textContent = "Музыка играет";
+        musicBtn.classList.add("playing");
+
+    }else{
+
+        music.pause();
+
+        musicIcon.textContent = "▶";
+        musicText.textContent = "Включить музыку";
+        musicBtn.classList.remove("playing");
+
+    }
+
+});
+</script>
+
+<style>
+    @import url('https://fonts.cdnfonts.com/css/anastasia-script-personal-use');
+</style>
+                
+
+</body>
+</html>
